@@ -1,0 +1,39 @@
+{
+  "schema_version": "1.0",
+  "repository": "https://github.com/kf4019165-bot/nexsus_ai",
+  "mods": [
+    {
+      "id": "quick_sysinfo",
+      "file": "skills/quick_sysinfo/SKILL.md",
+      "title": "Быстрая сводка системы • Nexus Pulse",
+      "short_desc": "Проверка CPU, GPU, ОЗУ, дисков и процессов через system_cli.",
+      "version": "1.0.0",
+      "task_level": 3,
+      "task_type": "hardware_check",
+      "allowed_tools": [
+        "Bash",
+        "Read"
+      ],
+      "dependencies": [],
+      "github_url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/skills/quick_sysinfo/SKILL.md",
+      "sha256": "94ed717cc316eb8c476600b263160daf49a435aafee0380f2bbb6616363e50ce"
+    },
+    {
+      "id": "notes_briefing",
+      "file": "skills/notes_briefing/SKILL.md",
+      "title": "Выжимка заметок и задач • Nexus Brief",
+      "short_desc": "Структурированный разбор заметок с выделением решений, сроков и ответственных.",
+      "version": "1.0.0",
+      "task_level": 2,
+      "task_type": "summarize",
+      "allowed_tools": [
+        "Read",
+        "Grep",
+        "Glob"
+      ],
+      "dependencies": [],
+      "github_url": "https://raw.githubusercontent.com/kf4019165-bot/nexsus_ai/main/nexus_mods_repo/skills/notes_briefing/SKILL.md",
+      "sha256": "9b914b001ed82a30be022b75308cdc12bf48b6eee980f56ab12b29dc7e8c4f93"
+    }
+  ]
+}
